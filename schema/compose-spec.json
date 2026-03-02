@@ -982,8 +982,8 @@
               },
               "action": {
                 "type": "string",
-                "enum": ["rebuild", "sync", "restart", "sync+restart", "sync+exec"],
-                "description": "Action to take when a change is detected: rebuild the container, sync files, restart the container, sync and restart, or sync and execute a command."
+                "enum": ["rebuild", "sync", "restart", "sync+restart", "sync+exec", "pull+recreate"],
+                "description": "Action to take when a change is detected: rebuild the container, sync files, restart the container, sync and restart, sync and execute a command, or pull the image and recreate the container."
               },
               "target": {
                 "type": "string",
